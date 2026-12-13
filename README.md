@@ -43,3 +43,7 @@ tracked. Store copy and preview assets are in `store-assets/`.
 
 Hexed is licensed under the [GNU General Public License v3.0 or later](LICENSE).
 Copyright and project attribution are recorded in [NOTICE.md](NOTICE.md).
+
+## Support HexLabs
+
+[Support independent development on Ko-fi](https://ko-fi.com/hexmask).
